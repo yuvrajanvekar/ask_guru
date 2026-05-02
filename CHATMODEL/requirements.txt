@@ -1,0 +1,27 @@
+#Langchain Core
+langchain
+langchain-core
+
+#openai integration
+langchain-openai
+openai
+
+#anthropic integration
+langchain-anthropic
+
+#google gemini integration
+langchain-google-genai
+google-generativeai
+
+#huggingface integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+#environment variables management
+python-dotenv
+
+#machine learning utilities
+numpy
+scikit-learn
+torch
